@@ -1,0 +1,15 @@
+{
+  "name": "mcp-demo-app",
+  "version": "1.0.0",
+  "description": "A simple Node.js demo app with security vulnerabilities",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "keywords": ["demo", "security", "docker"],
+  "author": "Demo Author",
+  "license": "ISC"
+}
